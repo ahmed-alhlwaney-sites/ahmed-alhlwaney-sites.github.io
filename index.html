@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahmed | Writer, Translator and Video Editor</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Tahoma,sans-serif;color:#1d2433;background:#f7f8fb;line-height:1.6}
+header{background:#1f3a5f;color:#fff;padding:56px 20px;text-align:center}
+header img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #fff}
+h1{margin:16px 0 4px;font-size:2rem}p.sub{margin:0;opacity:.9}
+.lang{margin-top:18px}.lang button{background:#fff;color:#1f3a5f;border:0;padding:8px 18px;border-radius:20px;cursor:pointer;font-weight:600}
+main{max-width:900px;margin:auto;padding:30px 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#fff;border-radius:12px;padding:20px;box-shadow:0 2px 8px #0001}
+.card h3{margin-top:0;color:#1f3a5f}
+a.btn{display:inline-block;background:#e4572e;color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-weight:600}
+footer{text-align:center;padding:30px;color:#667}
+[data-ar]{}
+</style></head><body>
+<header>
+<img src="profile.jpg" alt="Ahmed">
+<h1 data-en="Ahmed" data-ar="أحمد">Ahmed</h1>
+<p class="sub" data-en="Arabic-English Writer, Translator and Video Editor" data-ar="كاتب ومترجم ومونتير فيديو (عربي - إنجليزي)">Arabic-English Writer, Translator and Video Editor</p>
+<div class="lang"><button onclick="t()">العربية / English</button></div>
+</header>
+<main>
+<h2 data-en="Services" data-ar="الخدمات">Services</h2>
+<div class="cards">
+<div class="card"><h3 data-en="Content Writing" data-ar="كتابة المحتوى">Content Writing</h3><p data-en="Articles, product descriptions and social posts in Arabic and English." data-ar="مقالات ووصف منتجات ومنشورات سوشيال ميديا بالعربي والإنجليزي.">Articles, product descriptions and social posts in Arabic and English.</p></div>
+<div class="card"><h3 data-en="Translation" data-ar="الترجمة">Translation</h3><p data-en="Clear, natural Arabic to English and English to Arabic translation." data-ar="ترجمة طبيعية وواضحة من العربي للإنجليزي والعكس.">Clear, natural Arabic to English and English to Arabic translation.</p></div>
+<div class="card"><h3 data-en="Video Editing" data-ar="مونتاج الفيديو">Video Editing</h3><p data-en="Clean cuts, captions and sound for YouTube, Reels and ads." data-ar="مونتاج نظيف وترجمة نصية وصوت لليوتيوب والريلز والإعلانات.">Clean cuts, captions and sound for YouTube, Reels and ads.</p></div>
+<div class="card"><h3 data-en="Simple Websites" data-ar="مواقع بسيطة">Simple Websites</h3><p data-en="Landing pages, portfolios and small stores, ready to publish." data-ar="صفحات هبوط ومواقع أعمال ومتاجر صغيرة جاهزة للنشر.">Landing pages, portfolios and small stores, ready to publish.</p></div>
+</div>
+<h2 data-en="About" data-ar="نبذة">About</h2>
+<p data-en="I'm Ahmed, based in Alexandria, Egypt. I work in Arabic and English, reply fast, and deliver on time." data-ar="أنا أحمد، من الإسكندرية، مصر. أشتغل بالعربي والإنجليزي، وبرد بسرعة وبسلّم في الميعاد.">I'm Ahmed, based in Alexandria, Egypt. I work in Arabic and English, reply fast, and deliver on time.</p>
+<p><a class="btn" href="mailto:ahmedsfa71@gmail.com" data-en="Get in touch" data-ar="تواصل معي">Get in touch</a></p>
+</main>
+<footer>Sample portfolio page</footer>
+<script>
+var ar=false;function t(){ar=!ar;document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';
+document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')})}
+</script></body></html>
