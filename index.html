@@ -1,39 +1,73 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ahmed | Writer, Translator and Video Editor</title>
+<title>Ahmed | Writer, Translator, Video Editor and Simple Websites</title>
+<meta name="description" content="Arabic-English content writer, translator, video editor and simple website builder based in Alexandria, Egypt.">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Tahoma,sans-serif;color:#1d2433;background:#f7f8fb;line-height:1.6}
-header{background:#1f3a5f;color:#fff;padding:56px 20px;text-align:center}
-header img{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #fff}
-h1{margin:16px 0 4px;font-size:2rem}p.sub{margin:0;opacity:.9}
-.lang{margin-top:18px}.lang button{background:#fff;color:#1f3a5f;border:0;padding:8px 18px;border-radius:20px;cursor:pointer;font-weight:600}
-main{max-width:900px;margin:auto;padding:30px 20px}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Tahoma,sans-serif;color:#1d2433;background:#f7f8fb;line-height:1.65}
+header{background:linear-gradient(135deg,#1f3a5f,#0b1220);color:#fff;padding:56px 20px 48px;text-align:center}
+header img{width:130px;height:130px;border-radius:50%;object-fit:cover;border:4px solid #fff}
+h1{margin:16px 0 6px;font-size:2.2rem}p.sub{margin:0 auto;max-width:620px;opacity:.92;font-size:1.1rem}
+.top{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.lang button{background:#fff;color:#1f3a5f;border:0;padding:10px 20px;border-radius:22px;cursor:pointer;font-weight:700}
+a.btn{display:inline-block;background:#e4572e;color:#fff;padding:12px 26px;border-radius:22px;text-decoration:none;font-weight:700}
+main{max-width:960px;margin:auto;padding:10px 20px 30px}
+h2{color:#1f3a5f;margin:42px 0 14px;font-size:1.6rem}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.card{background:#fff;border-radius:12px;padding:20px;box-shadow:0 2px 8px #0001}
-.card h3{margin-top:0;color:#1f3a5f}
-a.btn{display:inline-block;background:#e4572e;color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-weight:600}
-footer{text-align:center;padding:30px;color:#667}
-[data-ar]{}
+.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 2px 10px #0001}
+.card h3{margin:0 0 6px;color:#1f3a5f}.price{display:inline-block;margin-top:8px;background:#fff2ee;color:#c2411f;font-weight:700;padding:3px 12px;border-radius:12px;font-size:.92rem}
+.video{display:flex;gap:24px;align-items:center;flex-wrap:wrap;background:#fff;border-radius:14px;padding:20px;box-shadow:0 2px 10px #0001}
+.video video{width:260px;max-width:100%;border-radius:12px;background:#000}.video div{flex:1;min-width:240px}
+.samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.sample small{color:#667;display:block;margin-bottom:6px}.sample blockquote{margin:0;padding:10px 14px;background:#f1f4f9;border-radius:10px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.step{background:#fff;border-radius:14px;padding:20px;box-shadow:0 2px 10px #0001}.step:before{counter-increment:s;content:counter(s);display:inline-flex;width:34px;height:34px;border-radius:50%;background:#1f3a5f;color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:8px}
+details{background:#fff;border-radius:12px;padding:14px 18px;margin-bottom:10px;box-shadow:0 2px 8px #0001}summary{cursor:pointer;font-weight:700;color:#1f3a5f}
+.contact{text-align:center;background:#1f3a5f;color:#fff;border-radius:16px;padding:34px 20px;margin-top:40px}.contact a.mail{color:#ffd23f;font-size:1.25rem;font-weight:700}
+footer{text-align:center;padding:26px;color:#667;font-size:.9rem}
 </style></head><body>
 <header>
 <img src="profile.jpg" alt="Ahmed">
 <h1 data-en="Ahmed" data-ar="أحمد">Ahmed</h1>
-<p class="sub" data-en="Arabic-English Writer, Translator and Video Editor" data-ar="كاتب ومترجم ومونتير فيديو (عربي - إنجليزي)">Arabic-English Writer, Translator and Video Editor</p>
-<div class="lang"><button onclick="t()">العربية / English</button></div>
+<p class="sub" data-en="Arabic-English writer, translator and video editor. I also build simple websites. Based in Alexandria, Egypt." data-ar="كاتب ومترجم ومونتير فيديو (عربي - إنجليزي). وكمان بصمم مواقع بسيطة. من الإسكندرية، مصر.">Arabic-English writer, translator and video editor. I also build simple websites. Based in Alexandria, Egypt.</p>
+<div class="top"><a class="btn" href="mailto:ahmedsfa71@gmail.com" data-en="Get a quote" data-ar="اطلب عرض سعر">Get a quote</a><span class="lang"><button onclick="t()">العربية / English</button></span></div>
 </header>
 <main>
-<h2 data-en="Services" data-ar="الخدمات">Services</h2>
+<h2 data-en="What I do" data-ar="أعمل إيه">What I do</h2>
 <div class="cards">
-<div class="card"><h3 data-en="Content Writing" data-ar="كتابة المحتوى">Content Writing</h3><p data-en="Articles, product descriptions and social posts in Arabic and English." data-ar="مقالات ووصف منتجات ومنشورات سوشيال ميديا بالعربي والإنجليزي.">Articles, product descriptions and social posts in Arabic and English.</p></div>
-<div class="card"><h3 data-en="Translation" data-ar="الترجمة">Translation</h3><p data-en="Clear, natural Arabic to English and English to Arabic translation." data-ar="ترجمة طبيعية وواضحة من العربي للإنجليزي والعكس.">Clear, natural Arabic to English and English to Arabic translation.</p></div>
-<div class="card"><h3 data-en="Video Editing" data-ar="مونتاج الفيديو">Video Editing</h3><p data-en="Clean cuts, captions and sound for YouTube, Reels and ads." data-ar="مونتاج نظيف وترجمة نصية وصوت لليوتيوب والريلز والإعلانات.">Clean cuts, captions and sound for YouTube, Reels and ads.</p></div>
-<div class="card"><h3 data-en="Simple Websites" data-ar="مواقع بسيطة">Simple Websites</h3><p data-en="Landing pages, portfolios and small stores, ready to publish." data-ar="صفحات هبوط ومواقع أعمال ومتاجر صغيرة جاهزة للنشر.">Landing pages, portfolios and small stores, ready to publish.</p></div>
+<div class="card"><h3 data-en="Content Writing" data-ar="كتابة المحتوى">Content Writing</h3><p data-en="Articles, product descriptions, ad copy and social posts in Arabic and English." data-ar="مقالات ووصف منتجات وإعلانات ومنشورات سوشيال ميديا بالعربي والإنجليزي.">Articles, product descriptions, ad copy and social posts in Arabic and English.</p><span class="price" data-en="$8 / hour" data-ar="8 دولار / ساعة">$8 / hour</span></div>
+<div class="card"><h3 data-en="Translation" data-ar="الترجمة">Translation</h3><p data-en="Natural Arabic to English and English to Arabic translation that keeps tone and meaning." data-ar="ترجمة طبيعية من العربي للإنجليزي والعكس مع الحفاظ على المعنى والأسلوب.">Natural Arabic to English and English to Arabic translation that keeps tone and meaning.</p><span class="price" data-en="$8 / hour" data-ar="8 دولار / ساعة">$8 / hour</span></div>
+<div class="card"><h3 data-en="Video Editing" data-ar="مونتاج الفيديو">Video Editing</h3><p data-en="Clean cuts, captions, sound and pacing for YouTube, Reels, Shorts and ads." data-ar="قطع نظيف وترجمة نصية وصوت وإيقاع مناسب لليوتيوب والريلز والشورتس والإعلانات.">Clean cuts, captions, sound and pacing for YouTube, Reels, Shorts and ads.</p><span class="price" data-en="$8 / hour" data-ar="8 دولار / ساعة">$8 / hour</span></div>
+<div class="card"><h3 data-en="Simple Website Design and Setup" data-ar="تصميم وإنشاء مواقع بسيطة">Simple Website Design and Setup</h3><p data-en="Landing page from $64, portfolio from $96, small online store from $200. One round of edits included. Domain and hosting are paid by the client." data-ar="صفحة هبوط من 64 دولار، موقع أعمال من 96 دولار، متجر إلكتروني صغير من 200 دولار. تعديل واحد مجاني. الدومين والاستضافة على العميل.">Landing page from $64, portfolio from $96, small online store from $200. One round of edits included. Domain and hosting are paid by the client.</p><span class="price" data-en="from $64" data-ar="من 64 دولار">from $64</span></div>
 </div>
-<h2 data-en="About" data-ar="نبذة">About</h2>
-<p data-en="I'm Ahmed, based in Alexandria, Egypt. I work in Arabic and English, reply fast, and deliver on time." data-ar="أنا أحمد، من الإسكندرية، مصر. أشتغل بالعربي والإنجليزي، وبرد بسرعة وبسلّم في الميعاد.">I'm Ahmed, based in Alexandria, Egypt. I work in Arabic and English, reply fast, and deliver on time.</p>
-<p><a class="btn" href="mailto:ahmedsfa71@gmail.com" data-en="Get in touch" data-ar="تواصل معي">Get in touch</a></p>
+
+<h2 data-en="Video editing showcase" data-ar="عيّنة مونتاج الفيديو">Video editing showcase</h2>
+<div class="video">
+<video controls preload="metadata" poster="poster.jpg" playsinline><source src="showcase-reel.mp4" type="video/mp4"></video>
+<div><h3 style="margin-top:0;color:#1f3a5f" data-en="A 16-second reel, made from scratch" data-ar="ريل 16 ثانية معمول من الصفر">A 16-second reel, made from scratch</h3>
+<p data-en="Fast transitions, bold Arabic and English captions that pop in on the beat, a music track and a clean ending. This is the pace and polish I bring to your Reels, Shorts and ads. Send me your footage and I will edit it the same way." data-ar="انتقالات سريعة، كتابة عربي وإنجليزي بتظهر مع الإيقاع، موسيقى ونهاية نظيفة. ده الإيقاع والشغل النضيف اللي بقدمه للريلز والشورتس والإعلانات بتاعتك. ابعتلي المقاطع وأنا أعدلها بنفس الشكل.">Fast transitions, bold Arabic and English captions that pop in on the beat, a music track and a clean ending. This is the pace and polish I bring to your Reels, Shorts and ads. Send me your footage and I will edit it the same way.</p></div>
+</div>
+
+<h2 data-en="Writing and translation samples" data-ar="عينات كتابة وترجمة">Writing and translation samples</h2>
+<div class="samples">
+<div class="card sample"><small data-en="Product description (sample)" data-ar="وصف منتج (عينة)">Product description (sample)</small><blockquote data-en="A stainless steel bottle that keeps drinks cold for 24 hours and hot for 12. Leak-proof lid, fits any cup holder, easy to clean. Built for the gym, the office and long trips." data-ar="زجاجة ستانلس ستيل بتحافظ على برودة المشروب 24 ساعة وسخونته 12 ساعة. غطاء مانع للتسريب، يناسب أي حامل أكواب، وسهلة التنظيف. مناسبة للجيم والشغل والسفر الطويل.">A stainless steel bottle that keeps drinks cold for 24 hours and hot for 12. Leak-proof lid, fits any cup holder, easy to clean. Built for the gym, the office and long trips.</blockquote></div>
+<div class="card sample"><small data-en="Translation (sample): Arabic to English" data-ar="ترجمة (عينة): من العربي للإنجليزي">Translation (sample): Arabic to English</small><blockquote dir="rtl" style="text-align:right">نقدم لك حلولاً بسيطة تساعدك على توفير الوقت وزيادة مبيعاتك من أول شهر.</blockquote><blockquote dir="ltr" style="margin-top:8px;text-align:left">We offer simple solutions that save you time and grow your sales from the very first month.</blockquote></div>
+</div>
+
+<h2 data-en="How it works" data-ar="الشغل بيمشي إزاي">How it works</h2>
+<div class="steps">
+<div class="step"><b data-en="Tell me what you need" data-ar="قولي محتاج إيه">Tell me what you need</b><p data-en="Send a short message with the job, the language and the deadline." data-ar="ابعتلي رسالة قصيرة فيها الشغل واللغة والميعاد.">Send a short message with the job, the language and the deadline.</p></div>
+<div class="step"><b data-en="Get a clear price" data-ar="سعر واضح">Get a clear price</b><p data-en="I reply fast with the price and delivery time before we start." data-ar="برد بسرعة بالسعر ووقت التسليم قبل ما نبدأ.">I reply fast with the price and delivery time before we start.</p></div>
+<div class="step"><b data-en="Delivery and one free edit" data-ar="تسليم وتعديل مجاني">Delivery and one free edit</b><p data-en="I deliver on time and fix one round of edits for free." data-ar="بسلّم في الميعاد وبعدّل مرة واحدة مجانًا.">I deliver on time and fix one round of edits for free.</p></div>
+</div>
+
+<h2 data-en="Questions" data-ar="أسئلة شائعة">Questions</h2>
+<details><summary data-en="Which languages do you work in?" data-ar="بتشتغل بأنهي لغات؟">Which languages do you work in?</summary><p data-en="Arabic and English, in both directions." data-ar="العربي والإنجليزي في الاتجاهين.">Arabic and English, in both directions.</p></details>
+<details><summary data-en="Do I pay for the domain and hosting of my website?" data-ar="الدومين والاستضافة عليا؟">Do I pay for the domain and hosting of my website?</summary><p data-en="Yes. They are paid by the client directly to the provider. My price covers design, content and setup." data-ar="أيوه، بيتدفعوا من العميل مباشرة للشركة. سعري بيشمل التصميم والمحتوى والتجهيز.">Yes. They are paid by the client directly to the provider. My price covers design, content and setup.</p></details>
+<details><summary data-en="How fast do you reply?" data-ar="بترد بسرعة قد إيه؟">How fast do you reply?</summary><p data-en="Usually within a few hours." data-ar="غالبًا خلال ساعات قليلة.">Usually within a few hours.</p></details>
+
+<div class="contact"><h2 style="color:#fff;margin-top:0" data-en="Let's work together" data-ar="تعالى نشتغل مع بعض">Let's work together</h2><p><a class="mail" href="mailto:ahmedsfa71@gmail.com">ahmedsfa71@gmail.com</a></p><p data-en="Alexandria, Egypt. Arabic and English." data-ar="الإسكندرية، مصر. عربي وإنجليزي.">Alexandria, Egypt. Arabic and English.</p></div>
 </main>
-<footer>Sample portfolio page</footer>
+<footer>&copy; Ahmed</footer>
 <script>
 var ar=false;function t(){ar=!ar;document.documentElement.lang=ar?'ar':'en';document.documentElement.dir=ar?'rtl':'ltr';
 document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.getAttribute(ar?'data-ar':'data-en')})}
